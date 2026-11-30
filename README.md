@@ -1,13 +1,16 @@
 ## Hi, I'm Gbolahan 👋
 
-**Azure Cloud Administrator** · [Microsoft Certified: Azure Administrator Associate (AZ-104)](https://learn.microsoft.com/api/credentials/share/en-gb/GbolahanCampbell-3034/2B98767CC77853E5?sharingId=F63B449FC34B1196) · SC-900 · Currently studying for SC-500
+**Azure Cloud Security** · [AZ-104 Azure Administrator Associate](https://learn.microsoft.com/api/credentials/share/en-gb/GbolahanCampbell-3034/2B98767CC77853E5?sharingId=F63B449FC34B1196) · SC-900 · AZ-900 · studying for SC-500
 
-I build, secure and troubleshoot Azure environments, and I document every one end to end: what I built, what broke, and how I fixed it.
+I secure, build and troubleshoot Azure environments, coming from healthcare IT, where systems have to stay up and patient data has to stay protected. Every project I build documents what I built, what broke, and how I proved the fix.
 
-- 🛡️ **Most recent:** a [Mini-SOC](https://github.com/Gcampbell-O/cloud-portfolio/tree/main/mini-soc) that caught a live SSH brute-force attack (3,661 attempts, 0 successful) with Microsoft Sentinel, then shut it down with just-in-time VM access
-- 🧱 **Infrastructure as code:** Bicep, deployed with GitHub Actions + OIDC (no stored secrets)
-- 🔐 **Identity:** Entra ID, Conditional Access, PIM, Access Reviews
-- 🌐 **Networking & operations:** VNets, NSGs, private endpoints, load balancers, Log Analytics/KQL, Azure Backup
-- 🎯 **Next:** SC-500
+### Recent security work
+- 🔥 **[Network security](https://github.com/Gcampbell-O/cloud-portfolio/tree/main/network-security-lab):** a hub-spoke network forcing all egress through **Azure Firewall**, and an **Application Gateway WAF** blocking SQL injection and XSS (403) while normal traffic passes, proven in KQL
+- 🛡️ **[Guardrails](https://github.com/Gcampbell-O/cloud-portfolio/tree/main/guardrails-lab):** **Azure Policy** rolled out Audit → Deny, auto-remediation with a least-privilege managed identity, and **Defender for Cloud** findings fixed and re-validated
+- 🔍 **[DevSecOps](https://github.com/Gcampbell-O/cloud-portfolio/tree/main/devsecops):** Checkov IaC scanning, CodeQL, Dependabot and secret scanning in CI, with 50 findings triaged and fixes validated
+- 🚨 **[Mini-SOC](https://github.com/Gcampbell-O/cloud-portfolio/tree/main/mini-soc):** caught a live SSH brute-force attack (3,661 attempts) with **Microsoft Sentinel** and shut it down with just-in-time access
 
-📂 **Portfolio:** [cloud-portfolio](https://github.com/Gcampbell-O/cloud-portfolio) · 💼 [LinkedIn](https://www.linkedin.com/in/gbolahan-campbell-88399642b/)
+### Toolbox
+Entra ID · Azure Policy · Defender for Cloud · Sentinel · Azure Firewall · WAF · Key Vault · Bicep · GitHub Actions (OIDC) · KQL · Azure CLI · PowerShell
+
+📂 **[Full portfolio: 11 projects](https://github.com/Gcampbell-O/cloud-portfolio)** · 💼 [LinkedIn](https://www.linkedin.com/in/gbolahan-campbell-88399642b/)
