@@ -1,8 +1,8 @@
 ## Hi, I'm Gbolahan 👋
 
-**Azure Cloud Security** · [AZ-104 Azure Administrator Associate](https://learn.microsoft.com/api/credentials/share/en-gb/GbolahanCampbell-3034/2B98767CC77853E5?sharingId=F63B449FC34B1196) · SC-900 · AZ-900 · studying for SC-500
+**Azure Cloud Security** · [AZ-104 Azure Administrator Associate](https://learn.microsoft.com/api/credentials/share/en-gb/GbolahanCampbell-3034/2B98767CC77853E5?sharingId=F63B449FC34B1196) · SC-900 · AZ-900 · SC-500
 
-I secure, build and troubleshoot Azure environments, coming from healthcare IT, where systems have to stay up and patient data has to stay protected. Every project I build documents what I built, what broke, and how I proved the fix.
+I secure, build and troubleshoot Azure environments. Every project here documents what I built, what broke, and how I proved the fix.
 
 ### Recent security work
 - 🔥 **[Network security](https://github.com/Gcampbell-O/cloud-portfolio/tree/main/network-security):** a hub-spoke network forcing all egress through **Azure Firewall**, and an **Application Gateway WAF** blocking SQL injection and XSS (403) while normal traffic passes, proven in KQL
